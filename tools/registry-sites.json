@@ -20,7 +20,7 @@
   "url_status": "200 (the earlier page had moved), checked 19 September 2026"
  },
  {
-  "name": "CEMC-Auvergne - Center for the Study of Congenital Malformations in Auvergne - contributes to the EUROCAT network",
+  "name": "CEMC-Auvergne: Center for the Study of Congenital Malformations in Auvergne - contributes to the EUROCAT network",
   "country": "France",
   "url": "https://portail-fresh.fr/",
   "registry_ids": [
@@ -75,7 +75,7 @@
   "url_status": "200, checked 19 September 2026"
  },
  {
-  "name": "ERN [CRANIO] - ERN CRANIO registry",
+  "name": "ERN [CRANIO]: ERN CRANIO registry",
   "country": "Netherlands",
   "url": "https://www.ern-cranio.eu/ern-cranio-registry",
   "registry_ids": [
@@ -84,7 +84,7 @@
   "url_status": "200, checked 19 September 2026"
  },
  {
-  "name": "ERN [EuroBloodNet] - ENROL: European Rare Blood Disorders Platform",
+  "name": "ERN [EuroBloodNet]: ENROL: European Rare Blood Disorders Platform",
   "country": "Spain",
   "url": "http://www.eurobloodnet.com/enrol/",
   "registry_ids": [
@@ -93,7 +93,7 @@
   "url_status": "200, checked 19 September 2026"
  },
  {
-  "name": "ERN [ITHACA] - ILIAD Rare Diseases patient registry: an International Library of Intellectual disability and Anomalies of Development",
+  "name": "ERN [ITHACA]: ILIAD Rare Diseases patient registry: an International Library of Intellectual disability and Anomalies of Development",
   "country": "France",
   "url": "https://ern-ithaca.eu/our-research-activities/iliad/",
   "registry_ids": [
@@ -102,7 +102,7 @@
   "url_status": "200, checked 19 September 2026"
  },
  {
-  "name": "ERN [Skin] - ERN-Skin REGISTRY: Interoperable ERN on Rare and Undiagnosed Skin Disorders",
+  "name": "ERN [Skin]: ERN-Skin REGISTRY: Interoperable ERN on Rare and Undiagnosed Skin Disorders",
   "country": "France",
   "url": "https://ern-skin.eu/erras-registry/",
   "registry_ids": [
@@ -111,7 +111,7 @@
   "url_status": "200, checked 19 September 2026"
  },
  {
-  "name": "ERN [VASCERN] - VASCERN Registries",
+  "name": "ERN [VASCERN]: VASCERN Registries",
   "country": "France",
   "url": "https://vascern.eu/group/registry/registry/",
   "registry_ids": [
@@ -342,7 +342,7 @@
   "url_status": "200, checked 19 September 2026"
  },
  {
-  "name": "RENAC - Portuguese registry of congenital anomalies (contributes to the EUROCAT network)",
+  "name": "RENAC: Portuguese registry of congenital anomalies (contributes to the EUROCAT network)",
   "country": "Portugal",
   "url": "https://www.insa.min-saude.pt/category/areas-de-atuacao/epidemiologia/",
   "registry_ids": [
@@ -398,7 +398,7 @@
   "url_status": "200, checked 19 September 2026"
  },
  {
-  "name": "RaraSwed - National registry Rare diseases",
+  "name": "RaraSwed: National registry Rare diseases",
   "country": "Sweden",
   "url": "https://csdsamverkan.se/halsoochsjukvard/raraswedkvalitetsregister.4.775d6a7818a68c2aa6e885b5.html",
   "registry_ids": [
@@ -551,5 +551,23 @@
    "434383"
   ],
   "url_status": "200, checked 19 September 2026"
+ },
+ {
+  "name": "Patient registry for thalidomide embryopathy",
+  "country": "Germany",
+  "url": "https://register-thalidomid-embryopathie.de/",
+  "registry_ids": [
+   "707682"
+  ],
+  "url_status": "200, checked 26 November 2026"
+ },
+ {
+  "name": "ACU patient registry",
+  "country": "Turkey",
+  "url": "https://www.acibadem.edu.tr/en/biobank/about-us",
+  "registry_ids": [
+   "1791962"
+  ],
+  "url_status": "200, checked 26 November 2026"
  }
 ]

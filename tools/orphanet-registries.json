@@ -1,6 +1,6 @@
 {
- "fetched": "2026-09-11T23:24:32.951Z",
- "source": "Orphanet, Research & trials > Patient registries, per ORPHAcode (direct / children / parent relation); ORPHA:498461 added on 21 September 2026 by reading Orphanet's registry search for that code in the browser (51 rows, 50 distinct registries, all of them already in this file). It is recorded as a children relation, as Orphanet's other groups of disorders are here: the code names a group rather than a disease, so a registry is coded for forms within it and not for it.",
+ "fetched": "2026-11-26T10:00:00.000Z",
+ "source": "Orphanet, Research & trials > Patient registries, per ORPHAcode (direct / children / parent relation): the registry lists of the 29 ORPHAcodes of the conditions page, read in the browser on 26 November 2026, with each registry's title as Orphanet gives it. 'direct' is a registry coded for the condition, 'children' one coded for a particular form of it, 'parent' one coded for a broader group that contains it.",
  "registries": [
   {
    "id": "59428",
@@ -8,32 +8,37 @@
    "local": "",
    "country": "AUSTRIA",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -49,12 +54,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -75,32 +82,37 @@
    "local": "Registre Central des Maladies Rares / Centraal Register Zeldzame Ziekten",
    "country": "BELGIUM",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -116,12 +128,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -138,12 +152,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -160,19 +176,21 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
   {
    "id": "33346",
-   "name": "CEMC-Auvergne - Center for the Study of Congenital Malformations in Auvergne - contributes to the EUROCAT network",
-   "local": "CEMC-Auvergne - Centre d'Etude des Malformations Congénitales en Auvergne - contribuant au réseau EUROCAT",
+   "name": "CEMC-Auvergne: Center for the Study of Congenital Malformations in Auvergne - contributes to the EUROCAT network",
+   "local": "CEMC-Auvergne: Centre d'Etude des Malformations Congénitales en Auvergne - contribuant au réseau EUROCAT",
    "country": "FRANCE",
    "direct": [
     "2440",
@@ -182,18 +200,20 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
   {
    "id": "643616",
-   "name": "ERN [ITHACA] - ILIAD Rare Diseases patient registry: an International Library of Intellectual disability and Anomalies of Development",
+   "name": "ERN [ITHACA]: ILIAD Rare Diseases patient registry: an International Library of Intellectual disability and Anomalies of Development",
    "local": "",
    "country": "FRANCE",
    "direct": [],
@@ -208,7 +228,7 @@
   },
   {
    "id": "643630",
-   "name": "ERN [Skin] - ERN-Skin REGISTRY: Interoperable ERN on Rare and Undiagnosed Skin Disorders",
+   "name": "ERN [Skin]: ERN-Skin REGISTRY: Interoperable ERN on Rare and Undiagnosed Skin Disorders",
    "local": "",
    "country": "FRANCE",
    "direct": [],
@@ -219,7 +239,7 @@
   },
   {
    "id": "643628",
-   "name": "ERN [VASCERN] - VASCERN Registries",
+   "name": "ERN [VASCERN]: VASCERN Registries",
    "local": "",
    "country": "FRANCE",
    "direct": [],
@@ -234,32 +254,37 @@
    "local": "Banque Nationale de Données Maladies Rares (BNDMR)",
    "country": "FRANCE",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -275,19 +300,21 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
   {
    "id": "725764",
    "name": "MARIANNE: National cohort dedicated to research on the biological and environmental determinants of autism and neurodevelopmental disorders",
-   "local": "MARIANNE : Cohorte nationale dédiéé à la recherche sur les déterminants biologiques et environnementaux de l'autisme et des troubles neuro-développementaux",
+   "local": "MARIANNE: Cohorte nationale dédiéé à la recherche sur les déterminants biologiques et environnementaux de l'autisme et des troubles neuro-développementaux",
    "country": "FRANCE",
    "direct": [],
    "children": [],
@@ -321,19 +348,21 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
   {
    "id": "414749",
    "name": "REMACOR: La Réunion Fench Island registry of congenital anomalies - contributes to the EUROCAT network",
-   "local": "REMACOR : Registre des anomalies congénitales de l'île de La Réunion -  contribuant au réseau EUROCAT",
+   "local": "REMACOR: Registre des anomalies congénitales de l'île de La Réunion -  contribuant au réseau EUROCAT",
    "country": "FRANCE",
    "direct": [
     "2440",
@@ -343,19 +372,21 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
   {
    "id": "28268",
    "name": "REMAPAR- Paris registry of congenital anomalies - contributes to the EUROCAT network",
-   "local": "REMAPAR - Registre des anomalies congénitales de Paris - contribuant au réseau EUROCAT",
+   "local": "REMAPAR: Registre des anomalies congénitales de Paris - contribuant au réseau EUROCAT",
    "country": "FRANCE",
    "direct": [
     "2440",
@@ -365,12 +396,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -387,12 +420,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -409,12 +444,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -435,32 +472,37 @@
    "local": "Mainzer Geburtenregister zur Erfassung angeborener Fehlbildungen bei Neugeborenen  - Eingebunden in das EUROCAT Netzwerk",
    "country": "GERMANY",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -469,32 +511,37 @@
    "local": "NARSE: Nationales Register für Seltene Erkrankungen",
    "country": "GERMANY",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -532,12 +579,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -554,12 +603,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -599,12 +650,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -621,12 +674,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -636,30 +691,35 @@
    "local": "EuRR-Bone: Registro Europeo per le malattie rare scheletriche e per le anomalie della mineralizzazione",
    "country": "ITALY",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
-    "294969",
-    "294967",
+    "93322",
     "93323",
-    "93458"
+    "93458",
+    "294925",
+    "294927",
+    "294967",
+    "294969",
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -686,12 +746,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -712,32 +774,37 @@
    "local": "Registro Nazionale Malformazioni Congenite (RNMC)",
    "country": "ITALY",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -746,32 +813,37 @@
    "local": "Registro Malattie Rare della Regione Veneto",
    "country": "ITALY",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -791,32 +863,37 @@
    "local": "RNMR: Registro Nazionale Malattie Rare",
    "country": "ITALY",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -832,12 +909,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -847,32 +926,37 @@
    "local": "Registro Toscano Malattie Rare",
    "country": "ITALY",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -881,35 +965,40 @@
    "local": "",
    "country": "NETHERLANDS",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
-    "294969",
-    "294967",
+    "93322",
     "93323",
-    "93458"
+    "93458",
+    "294925",
+    "294927",
+    "294967",
+    "294969",
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
    "id": "643588",
-   "name": "ERN [CRANIO] - ERN CRANIO registry",
+   "name": "ERN [CRANIO]: ERN CRANIO registry",
    "local": "",
    "country": "NETHERLANDS",
    "direct": [],
@@ -931,12 +1020,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -957,30 +1048,34 @@
    "local": "Norsk register for sjeldne, medfødte bensykdommer",
    "country": "NORWAY",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
-    "294969",
-    "294967",
+    "93322",
     "93323",
-    "93458"
+    "93458",
+    "294925",
+    "294927",
+    "294967",
+    "294969",
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -989,32 +1084,37 @@
    "local": "Norsk register for sjeldne diagnoser",
    "country": "NORWAY",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -1030,19 +1130,21 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
   {
    "id": "59379",
-   "name": "RENAC - Portuguese registry of congenital anomalies (contributes to the EUROCAT network)",
-   "local": "RENAC - Registo Nacional de Anomalias Congénitas (registo integrado na rede EUROCAT)",
+   "name": "RENAC: Portuguese registry of congenital anomalies (contributes to the EUROCAT network)",
+   "local": "RENAC: Registo Nacional de Anomalias Congénitas (registo integrado na rede EUROCAT)",
    "country": "PORTUGAL",
    "direct": [
     "2440",
@@ -1052,12 +1154,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -1078,38 +1182,43 @@
    "local": "ECEMC: Registro del Estudio Colaborativo Español de Malformaciones Congénitas",
    "country": "SPAIN",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
    "id": "643594",
-   "name": "ERN [EuroBloodNet] - ENROL: European Rare Blood Disorders Platform",
-   "local": "ERN [EuroBloodNet] - ENROL: Plataforma europea de enfermedades hematológicas raras",
+   "name": "ERN [EuroBloodNet]: ENROL: European Rare Blood Disorders Platform",
+   "local": "ERN [EuroBloodNet]: ENROL: Plataforma europea de enfermedades hematológicas raras",
    "country": "SPAIN",
    "direct": [],
    "children": [],
@@ -1123,32 +1232,37 @@
    "local": "Registro poblacional de enfermedades raras y anomalias congenitas de Cantabria",
    "country": "SPAIN",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -1164,12 +1278,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -1179,32 +1295,37 @@
    "local": "Registro de enfermedades raras de la Comunidad Autónoma de Aragón",
    "country": "SPAIN",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -1213,32 +1334,37 @@
    "local": "Registro de Enfermedades Raras de la Comunidad Autónoma de Euskadi",
    "country": "SPAIN",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -1247,32 +1373,37 @@
    "local": "Registro de enfermedades raras de Andalucía",
    "country": "SPAIN",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -1281,32 +1412,37 @@
    "local": "Registro de enfermedades raras de Extremadura",
    "country": "SPAIN",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -1315,32 +1451,37 @@
    "local": "RePER: Registro de Pacientes de Enfermedades Raras",
    "country": "SPAIN",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -1349,32 +1490,37 @@
    "local": "RERGA: Registro de enfermedades raras de Galicia",
    "country": "SPAIN",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -1383,32 +1529,37 @@
    "local": "RERNA: Registro poblacional de enfermedades raras de Navarra",
    "country": "SPAIN",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -1428,32 +1579,37 @@
    "local": "SIER-CV: Sistema de Información de Enfermedades Raras de la Comunitat Valenciana",
    "country": "SPAIN",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -1462,66 +1618,76 @@
    "local": "SIERrm: Sistema de Información sobre enfermedades raras de la Región de Murcia",
    "country": "SPAIN",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
    "id": "691316",
-   "name": "RaraSwed - National registry Rare diseases",
-   "local": "RaraSwed - Sällsynta diagnoser Nationellt kvalitetsregister",
+   "name": "RaraSwed: National registry Rare diseases",
+   "local": "RaraSwed: Sällsynta diagnoser Nationellt kvalitetsregister",
    "country": "SWEDEN",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -1537,12 +1703,14 @@
    "children": [
     "2913",
     "93458",
+    "294927",
+    "498457",
     "498461"
    ],
    "parent": [
     "93320",
-    "93322",
     "93321",
+    "93322",
     "93323"
    ]
   },
@@ -1575,32 +1743,37 @@
    "local": "Schweizer Register für seltene Krankheiten (SRSK)",
    "country": "SWITZERLAND",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -1621,31 +1794,35 @@
    "local": "",
    "country": "UNITED KINGDOM",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
   },
   {
@@ -1654,33 +1831,88 @@
    "local": "",
    "country": "UNITED STATES",
    "direct": [],
-   "children": [
-    "498461"
-   ],
+   "children": [],
    "parent": [
     "392",
     "974",
-    "2538",
     "1570",
     "2440",
-    "2935",
-    "3258",
-    "3103",
+    "2538",
     "2879",
     "2911",
     "2913",
-    "3320",
+    "2935",
+    "3103",
+    "3258",
     "3301",
-    "93320",
+    "3312",
+    "3320",
     "3329",
-    "93322",
+    "90025",
+    "93320",
     "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
     "294969",
     "295000",
-    "294967",
-    "93323",
-    "93458"
+    "295002",
+    "498457",
+    "498461"
    ]
+  },
+  {
+   "id": "1791962",
+   "name": "ACU patient registry",
+   "local": "",
+   "country": "TURKEY",
+   "direct": [],
+   "children": [],
+   "parent": [
+    "392",
+    "974",
+    "1570",
+    "2440",
+    "2538",
+    "2879",
+    "2911",
+    "2913",
+    "2935",
+    "3103",
+    "3258",
+    "3301",
+    "3312",
+    "3320",
+    "3329",
+    "90025",
+    "93320",
+    "93321",
+    "93322",
+    "93323",
+    "93458",
+    "294925",
+    "294927",
+    "294967",
+    "294969",
+    "295000",
+    "295002",
+    "498457",
+    "498461"
+   ]
+  },
+  {
+   "id": "707682",
+   "name": "Patient registry for thalidomide embryopathy",
+   "local": "Patientenregister Thalidomid-Embryopathie",
+   "country": "GERMANY",
+   "direct": [
+    "3312"
+   ],
+   "children": [],
+   "parent": []
   }
  ],
  "france_population_registries": {
@@ -1768,23 +2000,23 @@
   "3103",
   "3258",
   "3301",
+  "3312",
   "3320",
   "3329",
+  "90025",
   "93320",
   "93321",
   "93322",
   "93323",
   "93458",
+  "294925",
+  "294927",
   "294967",
   "294969",
   "295000",
+  "295002",
+  "498457",
   "498461"
  ],
- "codes_checked_note": "The ORPHAcodes whose registry lists were read from Orphanet one by one. A code outside this list has not been checked, and the conditions page says so rather than reporting no registry: the two are not the same statement. The 38 forms added to the conditions page on 21 September 2026 are not yet checked.",
- "orphanet_registry_counts": {
-  "498461": 51,
-  "294925": 28,
-  "90025": 28
- },
- "orphanet_registry_counts_note": "How many registries Orphanet's own page lists for a code, read in the browser on 21 September 2026. It is a count and not a list: which registries they are is not recorded here, so these codes stay outside codes_checked."
+ "codes_checked_note": "The ORPHAcodes whose registry lists were read from Orphanet one by one: every card's code, on 26 November 2026. A code outside this list has not been checked, and the conditions page says so rather than reporting no registry: the two are not the same statement. The forms Orphanet files under the cards are not read one by one; a registry coded for one of them reaches its card as a 'children' relation."
 }

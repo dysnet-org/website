@@ -2149,7 +2149,7 @@ def registry_evidence():
 
 
 # ── Which registries cover which condition ───────────────────────────────────
-# The register said, of the 72 registries, how many name a condition and how many hold it
+# The register says, of the registries on Orphanet, how many name a condition and how many hold it
 # inside a broader group. Turned the other way round the same data says something harder: for
 # each condition, whether any registry in Europe can count it at all. Three can be counted
 # directly. Two cannot be reached even by classification, and one of those is the commonest
@@ -2192,15 +2192,15 @@ def condition_registries_html(code):
     c = coverage_for(code)
     d, ch, pa = len(c["direct"]), len(c["child"]), len(c["parent"])
     if d:
-        txt = f'<strong>{d} registries</strong> record it by name'
+        txt = f'<strong>{d} registr{"ies" if d > 1 else "y"}</strong> record{"" if d > 1 else "s"} it by name'
         if pa:
             txt += f', {pa} more only inside a broader group'
     elif ch:
-        txt = f'<strong>{ch} registries</strong> record its specific forms'
+        txt = f'<strong>{ch} registr{"ies" if ch > 1 else "y"}</strong> record{"" if ch > 1 else "s"} its specific forms'
         if pa:
             txt += f', {pa} only inside a broader group'
     elif pa:
-        txt = f'No registry records it by name; <strong>{pa}</strong> reach it only inside a broader group'
+        txt = f'No registry records it by name; <strong>{pa}</strong> reach{"" if pa > 1 else "es"} it only inside a broader group'
     elif str(code) not in REG_CHECKED:
         n = REG_COUNTS.get(str(code))
         txt = (f'Orphanet lists <strong>{n} registries</strong> for this code, not yet read one by one'
@@ -2408,11 +2408,20 @@ def registries_html():
     <p>REMERA is also the only one that publishes figures for limbs. It puts the prevalence of limb reduction anomalies in the départements it watches at 8.7 per 10,000 births in 2020, and isolated unilateral transverse agenesis of the upper limb at 0.53 per 10,000 in 2017. Its own analysis of the Ain cluster, published in 2021, found 8 such cases among the 8,204 births between 2009 and 2014 inside a circle of 16.24 km, where 0.82 were expected.</p>
     <p class="annex-note">Sources: <a href="{fr.get("source_url", "")}" target="_blank" rel="noopener external">{fr.get("source", "")}</a>; the registries&rsquo; own websites, read 13 September 2026; Gnansia E, Michon L, Amar E, et al. <em>Birth Defects Res</em> 2021;113(13):1015-1025, <a href="https://doi.org/10.1002/bdr2.1876" target="_blank" rel="noopener external">doi:10.1002/bdr2.1876</a>. * Estimate of the births the registry would have covered had it been operating in 2019-2021. Live births and stillbirths. Download the data (JSON, CC BY 4.0): <a href="/data/registries.json">the {REG_SPLIT["total"]} Orphanet registry records</a>, <a href="/data/registry-areas.json">the registries and surveillance systems drawn beyond them</a>, and <a href="/data/registry-zones.json">the French registries by d&eacute;partement</a>.</p>
 """ if fr else ""
+    # a registry coded for one of our conditions outside the congenital-anomaly networks: Germany's
+    # patient registry for thalidomide embryopathy, the one registry on Orphanet given to one of them
+    thal = next((r for r in ORPHA_REGS.get("registries", []) if r["id"] == "707682" and r["direct"]), None)
+    coded_for = (f'the {eurocat} congenital-anomaly registries of the <strong>EUROCAT</strong> network, their national equivalents and '
+                 f'Germany&rsquo;s {thal["name"][0].lower() + thal["name"][1:]}' if thal else
+                 f'the {eurocat} congenital-anomaly registries of the <strong>EUROCAT</strong> network and their national equivalents')
+    dedicated = ("The thalidomide registry is the only one given to one of our conditions, and none covers limb differences as a whole: "
+                 "the DysNet initiative sets out to complement this landscape." if thal else
+                 "None of them is dedicated to limb differences: the DysNet initiative sets out to complement this landscape.")
     return f"""
     <div class="tick"></div>
     <p class="eyebrow">Registries on Orphanet</p>
     <h2 class="h2">{total} registries already record our conditions.</h2>
-    <p>Orphanet’s directory of patient registries, queried for each of the {len(names)} ORPHAcodes on this site (harvested {ORPHA_REGS.get("fetched", "")[:10]}). Two kinds of match: registries <strong>coded for</strong> one of our conditions, which are the {eurocat} congenital-anomaly registries of the <strong>EUROCAT</strong> network and their national equivalents, and registries that reach our conditions only <strong>by classification</strong>, as national rare-disease or rare-bone registries. None of them is dedicated to limb differences; this is the landscape the DysNet initiative sets out to complement, not to duplicate.</p>
+    <p>Orphanet’s directory of patient registries, queried for each of the {len(names)} ORPHAcodes on this site (harvested {ORPHA_REGS.get("fetched", "")[:10]}). Two kinds of match: registries <strong>coded for</strong> one of our conditions, which are {coded_for}, and registries that reach our conditions only <strong>by classification</strong>, such as national rare-disease or rare-bone registries. {dedicated}</p>
     {reg_filters_html(regs)}
     <div class="annex-wrap">
       <table class="annex reg-table" id="reg-table">

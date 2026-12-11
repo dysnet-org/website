@@ -314,6 +314,9 @@ SITE = ORIGIN + BASE
 GA_ID = "G-NYH16RRC5Q"
 CONSENT_KEY = "dysnet-consent"
 
+# Bing Webmaster Tools reads this tag on the home page to confirm that the site is ours (Loïc's Bing
+# account, the same code as on kheyla.loicrigal.com). Only the home page carries it.
+BING_VERIFY = '<meta name="msvalidate.01" content="17DE701378D8A3935E4B9C08C6EB1F8F">'
 ANALYTICS_HEAD = """<script>
 (function () {
   var h = location.hostname;
@@ -662,7 +665,7 @@ def head(title, desc, path, is_home=False, og=None, extra_ld=None, dates=None):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#2a0d47">
+<meta name="theme-color" content="#2a0d47">{BING_VERIFY if is_home else ""}
 <title>{full}</title>
 <meta name="description" content="{desc}">{'<meta name="robots" content="noindex">' if path == "/404/" else ""}
 <link rel="canonical" href="{canonical}">

@@ -525,7 +525,7 @@
    "since": "1967",
    "kind": "Hospital-based network",
    "classification": "Its own protocol, with ICD-10",
-   "website": "http://www.eclamc.org/",
+   "website": "https://www.eclamc.org/",
    "url_status": "200, checked 21 September 2026",
    "source": "Vianna FS, Lopez-Camelo JS, Leite JC, et al. Epidemiological surveillance of birth defects compatible with thalidomide embryopathy in Brazil. PLoS One 2011;6(7):e21735, doi:10.1371/journal.pone.0021735",
    "match": [

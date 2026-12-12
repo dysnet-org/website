@@ -116,7 +116,8 @@ def eu_pesticides():
             "from": r.get("approval_date") or "",
             "until": r.get("expiry_date") or "",
             "substitution": (r.get("candidate_for_substitution") or "").strip().lower() == "yes",
-            "url": law.group(1) if law else "https://ec.europa.eu/food/plant/pesticides/eu-pesticides-database/start/screen/active-substances",
+            # the database still prints some EUR-Lex links on http://; the https address answers the same
+            "url": law.group(1).replace("http://eur-lex.europa.eu/", "https://eur-lex.europa.eu/") if law else "https://ec.europa.eu/food/plant/pesticides/eu-pesticides-database/start/screen/active-substances",
         }
     return out
 

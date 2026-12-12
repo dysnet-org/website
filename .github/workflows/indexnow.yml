@@ -1,0 +1,23 @@
+# After a push to main that changes the sitemap, wait until GitHub Pages serves the new sitemap, then tell
+# the IndexNow engines (Bing, Yandex, Seznam) which pages are new or changed. Nobody has to run the ping.
+name: IndexNow
+on:
+  push:
+    branches: [main]
+    paths: ["docs/sitemap.xml"]
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Wait for the new sitemap to be live
+        run: |
+          for i in $(seq 1 30); do
+            curl -fsS "https://www.dysnet.org/sitemap.xml?nocache=$i" -o /tmp/live.xml && cmp -s /tmp/live.xml docs/sitemap.xml && { echo "live after $i tries"; exit 0; }
+            sleep 20
+          done
+          echo "::error::the live sitemap did not match the pushed one after 10 minutes"; exit 1
+      - name: Ping IndexNow with the changed pages
+        run: sh tools/ping-indexnow.sh "${{ github.event.before }}"

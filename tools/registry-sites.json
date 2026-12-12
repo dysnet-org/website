@@ -32,7 +32,7 @@
  {
   "name": "CORDS Registry: Coordination of Rare Diseases at Sanford Registry",
   "country": "United States",
-  "url": "http://www.sanfordresearch.org/cords/",
+  "url": "https://www.sanfordresearch.org/cords/",
   "registry_ids": [
    "325728"
   ],
@@ -50,7 +50,7 @@
  {
   "name": "Centre Saxony-Anhalt registry of congenital anomalies - contributes to the EUROCAT network",
   "country": "Germany",
-  "url": "http://www.angeborene-fehlbildungen.com/",
+  "url": "https://www.angeborene-fehlbildungen.com/",
   "registry_ids": [
    "59478"
   ],
@@ -59,7 +59,7 @@
  {
   "name": "ECEMC: Registry of the Spanish Collaborative Study of Congenital Malformations",
   "country": "Spain",
-  "url": "http://www.fundacion1000.es/ecemc",
+  "url": "https://www.fundacion1000.es/ecemc",
   "registry_ids": [
    "330384"
   ],
@@ -86,7 +86,7 @@
  {
   "name": "ERN [EuroBloodNet]: ENROL: European Rare Blood Disorders Platform",
   "country": "Spain",
-  "url": "http://www.eurobloodnet.com/enrol/",
+  "url": "https://www.eurobloodnet.com/enrol/",
   "registry_ids": [
    "643594"
   ],
@@ -152,7 +152,7 @@
  {
   "name": "EUROCAT VAUD Switzerland - Registry of congenital malformations of canton Vaud",
   "country": "Switzerland",
-  "url": "http://www.eurocat-network.eu/",
+  "url": "https://eu-rd-platform.jrc.ec.europa.eu/eurocat_en",
   "registry_ids": [
    "60053"
   ],
@@ -170,7 +170,7 @@
  {
   "name": "French National Registry for Rare Diseases (BNDMR)",
   "country": "France",
-  "url": "http://www.bndmr.fr/",
+  "url": "https://www.bndmr.fr/",
   "registry_ids": [
    "542523"
   ],
@@ -244,7 +244,7 @@
  {
   "name": "National Cleft Database",
   "country": "Ireland",
-  "url": "http://www.cleft.ie/?page_id=69",
+  "url": "https://www.cleft.ie/?page_id=69",
   "registry_ids": [
    "444860"
   ],
@@ -298,7 +298,7 @@
  {
   "name": "PRCM: Polish registry of congenital malformations - contributes to the EUROCAT network",
   "country": "Poland",
-  "url": "http://www.rejestrwad.pl/",
+  "url": "https://www.rejestrwad.pl/",
   "registry_ids": [
    "181308"
   ],
@@ -409,7 +409,7 @@
  {
   "name": "Rare Diseases Registry - Veneto Region",
   "country": "Italy",
-  "url": "http://malattierare.regione.veneto.it/",
+  "url": "https://malattierare.regione.veneto.it/",
   "registry_ids": [
    "74396"
   ],
@@ -509,7 +509,7 @@
  {
   "name": "SIERrm: Information System on rare diseases in the Region of Murcia (Spain)",
   "country": "Spain",
-  "url": "http://www.murciasalud.es/sier",
+  "url": "https://www.murciasalud.es/sier",
   "registry_ids": [
    "358298"
   ],
@@ -518,7 +518,7 @@
  {
   "name": "Swiss Cleft Lip and Palate Registry",
   "country": "Switzerland",
-  "url": "http://swisscleftregistry.org/",
+  "url": "https://swisscleftregistry.org/",
   "registry_ids": [
    "399507"
   ],

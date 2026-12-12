@@ -4,6 +4,8 @@
 
 Everything on this site may be quoted and reused with attribution to DysNet. Figures are sourced line by line; where the evidence is thin, the pages say so.
 
+Search engines and AI assistants that answer a reader's question may read every page. Crawlers that collect text to train AI models are asked to keep out of /knowledge/, /voice/ and /data/, as [robots.txt](https://www.dysnet.org/robots.txt) states.
+
 ## Registers (HTML, with the data behind each)
 
 - [Bibliography](https://www.dysnet.org/knowledge/bibliography/): 2032 peer-reviewed references on limb difference, thalidomide embryopathy and their causes. Data: [bibliography.json](https://www.dysnet.org/data/bibliography.json)
@@ -38,7 +40,7 @@ Everything on this site may be quoted and reused with attribution to DysNet. Fig
 - [About DysNet](https://www.dysnet.org/about/): DysNet, formerly EDRIC: the network for people with congenital limb differences, founded by thalidomide families and registered in Sweden in 2009.
 - [Statutes](https://www.dysnet.org/about/statutes/): The statutes of DYSNET (EDRIC), adopted 20 October 2011: objective, membership, meetings, board, accounts and amendment rules, readable online.
 - [Transparency](https://www.dysnet.org/about/transparency/): DysNet's governing documents in one place: statutes, annual accounts, AGM documents and reports, published for members and the public.
-- [Accessibility](https://www.dysnet.org/accessibility/): How accessible this site is, measured rather than claimed: what we tested, what passed, where it still falls short, and how to tell us when something blocks you.
+- [Accessibility](https://www.dysnet.org/accessibility/): How accessible this site is: what we tested, what passed, where it still falls short, and how to tell us when something blocks you.
 - [Contact](https://www.dysnet.org/contact/): Contact DysNet: info@dysnet.org, offices in Solna (Sweden) and Brussels (Belgium). For families, clinicians, researchers and associations.
 - [Support DysNet](https://www.dysnet.org/donate/): A one-off or monthly gift, membership or help in kind carries the three missions families rely on: knowledge, the registry and our voice.
 - [Knowledge](https://www.dysnet.org/knowledge/): Five maintained registers on limb difference: bibliography, registries, researchers, care centres and teratogens, plus studies you can join.

@@ -476,7 +476,7 @@ SEO_TITLES = {
     "/knowledge/teratogens/": "Teratogens register: substances of concern · DysNet",
     "/knowledge/understanding-dysmelia/": "Understanding dysmelia: conditions and ORPHAcodes · DysNet",
     "/knowledge/causes-of-dysmelia/": "Causes of dysmelia: what the evidence shows · DysNet",
-    "/knowledge/epidemiology/": "Epidemiology of dysmelia: birth prevalence and expected births · DysNet",
+    "/knowledge/epidemiology/": "Dysmelia birth prevalence and expected births · DysNet",
     "/knowledge/guides/patient-owned-registry/": "What is a patient-owned registry? · DysNet",
     "/registry/": "Patient-owned registry of limb malformations · DysNet",
     "/voice/": "Our voice: five demands for people with dysmelia · DysNet",
@@ -2542,7 +2542,7 @@ PAGES["/knowledge/ongoing-studies/"] = {
 
 PAGES["/knowledge/registries/"] = {
     "title": "Registries",
-    "desc": "The registries, surveillance programmes and cohorts that record limb differences: those listed on Orphanet, the members of EUROCAT and ICBDSR, national and state birth defects programmes, the seven French population registries and registries of limb loss.",
+    "desc": "Registries that record limb differences: those on Orphanet, members of EUROCAT and ICBDSR, national birth defects programmes and limb-loss registries.",
     "crumbs": [("/knowledge/", "Knowledge"), ("/knowledge/registries/", "Registries")],
     "body": f"""
 <section>
@@ -3093,6 +3093,7 @@ PAGES["/knowledge/teratogens/"] = {
     <h1 class="display">Teratogens register: which products can harm the unborn child, and who says so.</h1>
     <p class="tera-jump">{len(TERA.get('entries', []))} substances and products, searchable below. <a class="btn btn-ghost btn-sm" href="#how-to-read">How to read the register ↓</a></p>
     <div id="register"></div>
+    <h2 class="sr-only">The register</h2>
     {teratogens_html()}
     <div id="how-to-read"></div>
     {opener("01", "How to read it", f"Three levels of evidence, { {6: 'six', 7: 'seven', 8: 'eight', 9: 'nine', 10: 'ten', 11: 'eleven', 12: 'twelve'}.get(len({c for e in TERA.get('entries', []) for c in e['source_codes']}), len({c for e in TERA.get('entries', []) for c in e['source_codes']})) } sources, one status per jurisdiction.")}
@@ -4123,7 +4124,7 @@ def incidence_html():
 
 PAGES["/knowledge/epidemiology/"] = {
     "title": "Epidemiology",
-    "desc": "How common limb differences are at birth, with every figure's source and confidence interval, and how many affected births a year that means in each country.",
+    "desc": "How common limb differences are at birth, with each figure's source and confidence interval, and the affected births a year this means in each country.",
     "crumbs": [("/knowledge/", "Knowledge"), ("/knowledge/epidemiology/", "Epidemiology")],
     "body": f"""
 <section>
@@ -6351,7 +6352,7 @@ PAGES["/privacy/"] = {
 # checks are cheap enough to repeat on any build.
 PAGES["/accessibility/"] = {
     "title": "Accessibility",
-    "desc": "How accessible this site is, measured rather than claimed: what we tested, what passed, where it still falls short, and how to tell us when something blocks you.",
+    "desc": "How accessible this site is: what we tested, what passed, where it still falls short, and how to tell us when something blocks you.",
     "crumbs": [("/accessibility/", "Accessibility")],
     "body": f"""
 <section>
@@ -6413,13 +6414,15 @@ PAGES["/404/"] = {
       <a class="btn btn-ghost" href="/contact/">Contact us</a>
     </nav>
     <script>
-      // Old Wix URLs not covered by a redirect stub: send them to the closest new section.
+      // Old Wix and EDRIC URLs not covered by a redirect stub (index.php cannot have one on GitHub Pages):
+      // send them to the closest new section.
       (function () {
         var p = location.pathname.replace(/[/]+$/, "");
         var rules = [[/^[/]post[/]/, "/voice/reports/"], [/^[/]copy-.*(aussiehands|avbs|norske|limbs4life|contergan)/, "/about/members/"],
           [/^[/]copy-.*(pirola|moro)/, "/about/#board"], [/^[/]copy-.*(privacy|terms|meeting)/, "/about/transparency/"],
           [/^[/]copy-of-about-1$/, "/knowledge/researchers/"], [/^[/]copy-.*about/, "/knowledge/understanding-dysmelia/"],
-          [/^[/]copy-.*bank/, "/donate/"], [/^[/](profile|forum|members|our-members)/, "/about/members/"], [/^[/]copy-/, "/"]];
+          [/^[/]copy-.*bank/, "/donate/"], [/^[/](profile|forum|members|our-members)/, "/about/members/"], [/^[/]copy-/, "/"],
+          [/^[/]index[.]php$/, "/"], [/^[/](about[/])?edric/i, "/about/"]];
         for (var i = 0; i < rules.length; i++) if (rules[i][0].test(p)) { location.replace(rules[i][1]); return; }
       })();
     </script>
@@ -6477,12 +6480,15 @@ for _s in _POSTS:
 # (tools/build-member-pdfs.py). Paper outlives a URL, so the print carries this one and only this
 # changes: the registry page until the app opened to families, the app's own address since 3 November 2026.
 REDIRECTS["/app"] = REGISTRY_APP
+# Addresses of the EDRIC site before Wix that member associations still link to (Raggiungere, NESOS).
+REDIRECTS["/EDRIC/board"] = "/about/#board"
+REDIRECTS["/about/EDRIC"] = "/about/"
 
 
 def redirect_html(new_path):
     url = new_path if new_path.startswith("https://") else SITE + new_path   # an absolute target, for /app on launch day
     return (f'<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Page moved · DysNet</title>'
-            f'<meta name="robots" content="noindex"><link rel="canonical" href="{url}">'
+            f'<link rel="canonical" href="{url}">'
             f'<meta http-equiv="refresh" content="0; url={new_path}"><script>location.replace({json.dumps(new_path)});</script>'
             f'<style>body{{font-family:system-ui,sans-serif;margin:3rem;color:#241a33}}a{{color:#7222c2}}</style></head>'
             f'<body><p>This page has moved to <a href="{new_path}">{url}</a>.</p></body></html>\n')
@@ -6797,6 +6803,8 @@ def build():
             "CC BY 4.0, and is building a registry of limb malformations owned by the patient community itself, with Health Data Safe as the registry's technical and operational partner.", "",
             "Everything on this site may be quoted and reused with attribution to DysNet. Figures are sourced "
             "line by line; where the evidence is thin, the pages say so.", "",
+            f"Search engines and AI assistants that answer a reader's question may read every page. Crawlers that "
+            f"collect text to train AI models are asked to keep out of /knowledge/, /voice/ and /data/, as [robots.txt]({SITE}/robots.txt) states.", "",
             "## Registers (HTML, with the data behind each)", ""]
     for name, path, desc, f in reg:
         llms.append(f"- [{name}]({SITE}{path}): {desc}. Data: [{f}]({SITE}/data/{f})")

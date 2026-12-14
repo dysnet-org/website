@@ -5398,18 +5398,31 @@ def build_pilot_pdf():
 # teaser below reads this markup instead of a second list that would drift from it.
 REPORTS_FEED = """    <div style="margin-top:var(--space-4)">
       <article class="report" id="edpd-2026">
-        <p class="seat">European Disability Forum · European Day of Persons with Disabilities, Brussels</p>
-        <h2 class="h3">DysNet is invited to Brussels to talk about living and working across borders</h2>
-        <time datetime="2026-12-03">3 and 4 December 2026</time>
-        <p>Places in the room at the European Day of Persons with Disabilities go by invitation, and DysNet, which
-        <a href="#edpd-2024">took part in 2024</a>, has been invited again to the 2026 edition. Its theme is &ldquo;Travelling, living and working across borders: fair mobility and equal protection&rdquo;,
-        and for two days it brings the European institutions together with disability organisations from across the Union to share
-        knowledge, talks and ideas. The European Commission&rsquo;s Directorate-General for Justice and Consumers opens and closes it.</p>
-        <p>The first day asks whether the assessment of a disability is a starting block or a hurdle, and how social protection and
-        social security can follow a disabled person who moves from one member state to another. The second brings the Access City
-        Award, for the cities doing most to make urban life accessible, and a panel on barrier-free transport and passengers&rsquo;
-        rights. The theme meets two threads DysNet already follows: the European Disability Card, and the comparison of what each
-        country actually provides. The sessions are streamed, and anyone can register for the livestream on the Forum&rsquo;s page.</p>
+        <p class="seat">European Commission · European Day of Persons with Disabilities, Brussels</p>
+        <h2 class="h3">At the European Commission, DysNet speaks on assessing disability and independent living</h2>
+        <time datetime="2026-12-03">3 and 4 December 2026 · Claudio Pirola</time>
+        <p>Claudio Pirola, DysNet&rsquo;s Chair, was accredited at the European Commission in Brussels for the 2026 European Day
+        of Persons with Disabilities, which DysNet also attended <a href="#edpd-2024">in 2024</a>. Its theme was &ldquo;Travelling,
+        living and working across borders: fair mobility and equal protection&rdquo;, and its first day asked whether the assessment
+        of a disability is a starting block or a hurdle. DysNet brought its thoughts on how a disability is assessed and recognised,
+        and on the actions that must follow, with independent living as the aim.</p>
+        <blockquote class="report-quote">
+          <p>It was an honour and a privilege to be credited at the EU Commission last December 3-4, 2026 in Brussels in the context
+          of the European Disability Day with our thoughts about assessment, recognition of disability and consequent necessary
+          actions to be implemented in a perspective of independent living.</p>
+          <p>The event was also an opportunity to consolidate relationships with associations, persons with disability, policy makers
+          and institutional representatives with focus on strengths and weaknesses concerning the condition of disability in various
+          EU Countries.</p>
+          <footer>Claudio Pirola, DysNet&rsquo;s Chairman</footer>
+        </blockquote>
+        <figure class="photo" style="margin-top:var(--space-3)"><picture><source srcset="/assets/img/edpd-2026-livestream.webp" type="image/webp"><img src="/assets/img/edpd-2026-livestream.jpg" alt="The conference hall on the European Commission&rsquo;s livestream, with delegates seated behind DG COMM name plates and a sign-language interpreter beside the picture" width="1200" height="675" loading="lazy" decoding="async"></picture>
+          <figcaption>The conference, streamed by the European Commission with sign-language interpretation. Screenshot of the Commission&rsquo;s livestream.</figcaption></figure>
+        <div class="grid cols-2" style="margin-top:var(--space-2)">
+          <figure class="photo"><picture><source srcset="/assets/img/edpd-2026-berlaymont.webp" type="image/webp"><img src="/assets/img/edpd-2026-berlaymont.jpg" alt="European Union flags in front of the curved glass fa&ccedil;ade of the Berlaymont, under a blue sky" width="1000" height="750" loading="lazy" decoding="async"></picture>
+            <figcaption>Flags in front of the Berlaymont, seat of the European Commission, on 3 December. Photo: DysNet.</figcaption></figure>
+          <figure class="photo"><picture><source srcset="/assets/img/edpd-2026-brussels-evening.webp" type="image/webp"><img src="/assets/img/edpd-2026-brussels-evening.jpg" alt="Four men smiling at a table in a Brussels restaurant with tiled walls and a stained-glass panel" width="1000" height="750" loading="lazy" decoding="async"></picture>
+            <figcaption>In Brussels, the evening before the conference. Photo: DysNet.</figcaption></figure>
+        </div>
         <p class="src">European Disability Forum ·
         <a href="https://www.edf-feph.org/events-slug/european-day-of-persons-with-disabilities-2026/" target="_blank" rel="noopener external">European Day of Persons with Disabilities 2026 ↗</a></p>
       </article>
